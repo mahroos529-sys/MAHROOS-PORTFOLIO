@@ -130,6 +130,7 @@ Browsers may require user interaction before playing audio. Visitors can use the
 - [LinkedIn](https://www.linkedin.com/in/mohamed-mahroos)
 - [Email](mailto:mahroos529@gmail.com)
 - [Portfolio](https://mahroos529-sys.github.io/MAHROOS-PORTFOLIO/)
+- [instagram](https://www.instagram.com/mahrooz_b.md/)
 
 ---
 
