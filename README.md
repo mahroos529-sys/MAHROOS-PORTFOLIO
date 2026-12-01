@@ -132,6 +132,12 @@ Browsers may require user interaction before playing audio. Visitors can use the
 - [Portfolio](https://mahroos529-sys.github.io/MAHROOS-PORTFOLIO/)
 - [instagram](https://www.instagram.com/mahrooz_b.md/)
 
+- 
+## 📄 Professional Resume
+
+[![View Resume](https://img.shields.io/badge/View%20My%20Resume-000000?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://mahroos529-sys.github.io/MAHROOS-PORTFOLIO/MOHAMED%20MAHROOS%20RESUME.pdf)
+
+
 ---
 
 “Code is my canvas, logic is my brush.”
