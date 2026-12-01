@@ -4,6 +4,12 @@ My personal portfolio showcasing my projects, technical skills, training and edu
 
 I’m Mohamed Mahroos, a B.Tech Information Technology student at SRM Valliammai Engineering College, interested in software development, web development and web designing.
 
+
+## 📄 Professional Resume
+
+[![View Resume](https://img.shields.io/badge/View%20My%20Resume-000000?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://mahroos529-sys.github.io/MAHROOS-PORTFOLIO/MOHAMED%20MAHROOS%20RESUME.pdf)
+
+
 🌐 **[View Live Portfolio](https://mahroos529-sys.github.io/MAHROOS-PORTFOLIO/)**
 
 ## About the Portfolio
@@ -131,11 +137,6 @@ Browsers may require user interaction before playing audio. Visitors can use the
 - [Email](mailto:mahroos529@gmail.com)
 - [Portfolio](https://mahroos529-sys.github.io/MAHROOS-PORTFOLIO/)
 - [instagram](https://www.instagram.com/mahrooz_b.md/)
-
-- 
-## 📄 Professional Resume
-
-[![View Resume](https://img.shields.io/badge/View%20My%20Resume-000000?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://mahroos529-sys.github.io/MAHROOS-PORTFOLIO/MOHAMED%20MAHROOS%20RESUME.pdf)
 
 
 ---
